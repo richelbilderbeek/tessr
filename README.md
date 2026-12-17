@@ -6,7 +6,8 @@
 [![codecov](https://codecov.io/gh/richelbilderbeek/tessr/branch/main/graph/badge.svg)](https://app.codecov.io/gh/richelbilderbeek/tessr)
 [![Create Zensical website](https://github.com/richelbilderbeek/tessr/actions/workflows/create_zensical_website.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/tessr/actions/workflows/create_zensical_website.yaml)
 
-R package to scrape the events of [TeSS](https://tess.elixir-europe.org/events).
+R package to get the events of [TeSS](https://tess.elixir-europe.org/events),
+the ELIXIR Training e-Support System, using the TeSS JSON API.
 
 - [Website](https://richelbilderbeek.github.io/tessr/)
 

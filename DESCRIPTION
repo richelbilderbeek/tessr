@@ -1,10 +1,11 @@
 Package: tessr
-Title: Scrape the Events of TeSS
+Title: Get the Events of TeSS
 Version: 0.0.0.9000
 Authors@R: c(
     person("Richèl J.C.", "Bilderbeek", email = "rjcbilderbeek@gmail.com", role = c("aut", "cre"), comment = c(ORCID = "0000-0003-1107-7049")))
-Description: Scrape the upcoming events listed by TeSS, the ELIXIR
-    Training e-Support System, at <https://tess.elixir-europe.org/events>.
+Description: Get the upcoming events listed by TeSS, the ELIXIR
+    Training e-Support System, at <https://tess.elixir-europe.org/events>,
+    using the TeSS JSON API.
 License: GPL-3
 URL: https://github.com/richelbilderbeek/tessr
 BugReports: https://github.com/richelbilderbeek/tessr/issues

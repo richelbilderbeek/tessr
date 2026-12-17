@@ -1,8 +1,9 @@
 # tessr
 
-`tessr` is an R package to scrape the upcoming events
+`tessr` is an R package to get the upcoming events
 listed by [TeSS](https://tess.elixir-europe.org/events),
-the ELIXIR Training e-Support System.
+the ELIXIR Training e-Support System,
+using the [TeSS JSON API](https://tess.elixir-europe.org/api/json_api).
 
 ## Installation
 
