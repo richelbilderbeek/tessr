@@ -23,3 +23,10 @@ test_that("get_events gives the title and URLs of each event", {
     all(startsWith(events$tess_url, "https://tess.elixir-europe.org/events/"))
   )
 })
+
+test_that("check_number_of_events accepts JSON without a reported count", {
+  json <- read_events_json(url = get_example_url())
+  events <- convert_json_to_events(json)
+  json$meta <- NULL
+  expect_silent(check_number_of_events(events, json))
+})

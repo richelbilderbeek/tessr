@@ -17,6 +17,13 @@
 #' convert_json_to_events(json)
 #' @export
 convert_json_to_events <- function(json) {
+  if (!"data" %in% names(json)) {
+    stop(
+      "The JSON does not look like TeSS events: it has no 'data' element. ",
+      "Names of the elements: ", toString(names(json)),
+      call. = FALSE
+    )
+  }
   events <- json$data
   mode <- purrr::map_chr(events, get_attribute, name = "presence")
   tibble::tibble(
