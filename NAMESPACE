@@ -2,6 +2,7 @@
 
 export(convert_json_to_events)
 export(convert_timestamp_to_date)
+export(create_location)
 export(get_attribute)
 export(get_events)
 export(get_example_url)

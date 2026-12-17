@@ -9,12 +9,16 @@
 #'   * `tess_url`: the URL of the event at TeSS
 #'   * `start_date`: the first day of the event
 #'   * `end_date`: the last day of the event
+#'   * `mode`: is the event `"online"`, `"onsite"` or `"hybrid"`?
+#'   * `location`: the city and country of the event,
+#'     `NA` for online events, see [create_location]
 #' @examples
 #' json <- read_events_json(url = get_example_url())
 #' convert_json_to_events(json)
 #' @export
 convert_json_to_events <- function(json) {
   events <- json$data
+  mode <- purrr::map_chr(events, get_attribute, name = "presence")
   tibble::tibble(
     title = purrr::map_chr(events, get_attribute, name = "title"),
     url = purrr::map_chr(events, get_attribute, name = "url"),
@@ -27,6 +31,12 @@ convert_json_to_events <- function(json) {
     ),
     end_date = convert_timestamp_to_date(
       purrr::map_chr(events, get_attribute, name = "end")
+    ),
+    mode = mode,
+    location = create_location(
+      city = purrr::map_chr(events, get_attribute, name = "city"),
+      country = purrr::map_chr(events, get_attribute, name = "country"),
+      mode = mode
     )
   )
 }

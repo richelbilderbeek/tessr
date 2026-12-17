@@ -17,6 +17,9 @@ a tibble with one row per event, with columns:
 \item \code{tess_url}: the URL of the event at TeSS
 \item \code{start_date}: the first day of the event
 \item \code{end_date}: the last day of the event
+\item \code{mode}: is the event \code{"online"}, \code{"onsite"} or \code{"hybrid"}?
+\item \code{location}: the city and country of the event,
+\code{NA} for online events, see \link{create_location}
 }
 }
 \description{
