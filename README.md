@@ -1,4 +1,4 @@
-# tessr
+# tessr <img src="man/figures/logo.svg" align="right" height="139" alt="tessr logo" />
 
 [![R-CMD-check](https://github.com/richelbilderbeek/tessr/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/tessr/actions/workflows/R-CMD-check.yaml)
 [![lint](https://github.com/richelbilderbeek/tessr/actions/workflows/lint.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/tessr/actions/workflows/lint.yaml)

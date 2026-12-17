@@ -1,5 +1,7 @@
 # tessr
 
+<img src="logo.svg" align="right" height="139" alt="tessr logo" />
+
 `tessr` is an R package to get the upcoming events
 listed by [TeSS](https://tess.elixir-europe.org/events),
 the ELIXIR Training e-Support System,
