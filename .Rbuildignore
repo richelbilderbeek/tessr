@@ -9,3 +9,4 @@
 ^\.lintr$
 ^codecov\.yml$
 ^README\.md$
+^\.cache$
