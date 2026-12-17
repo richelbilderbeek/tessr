@@ -1,2 +1,25 @@
 # tessr
-R package to scrape the TESS events
+
+[![R-CMD-check](https://github.com/richelbilderbeek/tessr/actions/workflows/R-CMD-check.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/tessr/actions/workflows/R-CMD-check.yaml)
+[![lint](https://github.com/richelbilderbeek/tessr/actions/workflows/lint.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/tessr/actions/workflows/lint.yaml)
+[![test-coverage](https://github.com/richelbilderbeek/tessr/actions/workflows/test-coverage.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/tessr/actions/workflows/test-coverage.yaml)
+[![codecov](https://codecov.io/gh/richelbilderbeek/tessr/branch/main/graph/badge.svg)](https://app.codecov.io/gh/richelbilderbeek/tessr)
+[![Create Zensical website](https://github.com/richelbilderbeek/tessr/actions/workflows/create_zensical_website.yaml/badge.svg?branch=main)](https://github.com/richelbilderbeek/tessr/actions/workflows/create_zensical_website.yaml)
+
+R package to scrape the events of [TeSS](https://tess.elixir-europe.org/events).
+
+- [Website](https://richelbilderbeek.github.io/tessr/)
+
+## Installation
+
+```r
+remotes::install_github("richelbilderbeek/tessr")
+```
+
+## Example
+
+```r
+library(tessr)
+events <- get_events()
+events
+```

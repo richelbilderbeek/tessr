@@ -1,0 +1,24 @@
+# tessr
+
+`tessr` is an R package to scrape the upcoming events
+listed by [TeSS](https://tess.elixir-europe.org/events),
+the ELIXIR Training e-Support System.
+
+## Installation
+
+```r
+remotes::install_github("richelbilderbeek/tessr")
+```
+
+## Example
+
+```r
+library(tessr)
+events <- get_events()
+events
+```
+
+## Links
+
+- [Source code](https://github.com/richelbilderbeek/tessr)
+- [TeSS events](https://tess.elixir-europe.org/events)

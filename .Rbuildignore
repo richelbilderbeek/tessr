@@ -1,0 +1,11 @@
+^tessr\.Rproj$
+^\.Rproj\.user$
+^LICENSE$
+^\.github$
+^scripts$
+^docs$
+^zensical\.toml$
+^site$
+^\.lintr$
+^codecov\.yml$
+^README\.md$
