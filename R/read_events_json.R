@@ -16,7 +16,25 @@ read_events_json <- function(url = get_tess_url()) {
       call. = FALSE
     )
   }
-  if (!is_web_url(url) && !file.exists(url)) {
+  if (is_web_url(url)) {
+    text <- read_text_from_web(url)
+  } else {
+    text <- read_text_from_file(url)
+  }
+  convert_text_to_json(text, url = url)
+}
+
+#' Read text from a file
+#'
+#' Read text from a file. Gives a helpful error if the file is absent.
+#' @inheritParams read_events_json
+#' @return the text, as one character string
+#' @examples
+#' text <- read_text_from_file(url = get_example_url())
+#' substr(text, 1, 80)
+#' @export
+read_text_from_file <- function(url) {
+  if (!file.exists(url)) {
     stop(
       "Cannot find the file '", url, "'. ",
       "'url' must be a URL starting with 'https://' ",
@@ -25,7 +43,7 @@ read_events_json <- function(url = get_tess_url()) {
     )
   }
   lines <- readLines(url, warn = FALSE, encoding = "UTF-8")
-  convert_text_to_json(paste(lines, collapse = "\n"), url = url)
+  paste(lines, collapse = "\n")
 }
 
 #' Determine if a URL is a web URL
