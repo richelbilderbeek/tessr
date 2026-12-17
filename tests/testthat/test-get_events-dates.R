@@ -1,0 +1,10 @@
+test_that("get_events gives the first and last day of each event", {
+  events <- get_events(url = get_example_url())
+  expect_s3_class(events$start_date, "Date")
+  expect_s3_class(events$end_date, "Date")
+  expect_equal(events$start_date[1], as.Date("2026-10-01"))
+  expect_equal(events$end_date[1], as.Date("2027-05-31"))
+  expect_false(anyNA(events$start_date))
+  expect_false(anyNA(events$end_date))
+  expect_true(all(events$start_date <= events$end_date))
+})
