@@ -15,6 +15,8 @@ a tibble with one row per event, with columns:
 \item \code{title}: the title of the event
 \item \code{url}: the URL of the event, at the website of the organizer
 \item \code{tess_url}: the URL of the event at TeSS
+\item \code{start_date}: the first day of the event
+\item \code{end_date}: the last day of the event
 }
 }
 \description{

@@ -7,6 +7,8 @@
 #'   * `title`: the title of the event
 #'   * `url`: the URL of the event, at the website of the organizer
 #'   * `tess_url`: the URL of the event at TeSS
+#'   * `start_date`: the first day of the event
+#'   * `end_date`: the last day of the event
 #' @examples
 #' json <- read_events_json(url = get_example_url())
 #' convert_json_to_events(json)
@@ -19,6 +21,12 @@ convert_json_to_events <- function(json) {
     tess_url = paste0(
       "https://tess.elixir-europe.org",
       purrr::map_chr(events, function(event) event$links$self)
+    ),
+    start_date = convert_timestamp_to_date(
+      purrr::map_chr(events, get_attribute, name = "start")
+    ),
+    end_date = convert_timestamp_to_date(
+      purrr::map_chr(events, get_attribute, name = "end")
     )
   )
 }
