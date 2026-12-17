@@ -17,7 +17,7 @@ remotes::install_github("richelbilderbeek/tessr")
 
 ```r
 library(tessr)
-events <- get_events()
+events <- get_upcoming_events()
 events
 ```
 

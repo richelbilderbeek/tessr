@@ -7,14 +7,14 @@
 #'   for its columns
 #' @examples
 #' # Use the events saved in this package, which works offline
-#' get_events(url = get_example_url())
+#' get_upcoming_events(url = get_example_url())
 #'
 #' \donttest{
 #'   # Use the events at the TeSS website
-#'   get_events()
+#'   get_upcoming_events()
 #' }
 #' @export
-get_events <- function(url = get_tess_url()) {
+get_upcoming_events <- function(url = get_tess_url()) {
   json <- read_events_json(url = url)
   events <- convert_json_to_events(json)
   check_number_of_events(events, json)

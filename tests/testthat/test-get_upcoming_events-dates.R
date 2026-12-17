@@ -1,5 +1,5 @@
-test_that("get_events gives the first and last day of each event", {
-  events <- get_events(url = get_example_url())
+test_that("get_upcoming_events gives the first and last day of each event", {
+  events <- get_upcoming_events(url = get_example_url())
   expect_s3_class(events$start_date, "Date")
   expect_s3_class(events$end_date, "Date")
   expect_equal(events$start_date[1], as.Date("2026-10-01"))

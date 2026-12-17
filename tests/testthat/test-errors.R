@@ -54,13 +54,13 @@ test_that("convert_timestamp_to_date gives a helpful error", {
   expect_true(is.na(convert_timestamp_to_date(NA_character_)))
 })
 
-test_that("get_events gives a helpful error if not all events are read", {
+test_that("get_upcoming_events gives an error if not all events are read", {
   json <- read_events_json(url = get_example_url())
   json$data <- json$data[1:100]
   path <- tempfile(fileext = ".json")
   jsonlite::write_json(json, path, auto_unbox = TRUE, null = "null")
   expect_error(
-    get_events(url = path),
+    get_upcoming_events(url = path),
     paste0(
       "Got 100 events, but TeSS reports 243 events. ",
       "Maybe increase 'per_page' in the URL"

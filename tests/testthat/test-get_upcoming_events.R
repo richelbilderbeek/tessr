@@ -1,11 +1,11 @@
-test_that("get_events gives one row per event", {
-  events <- get_events(url = get_example_url())
+test_that("get_upcoming_events gives one row per event", {
+  events <- get_upcoming_events(url = get_example_url())
   expect_true(tibble::is_tibble(events))
   expect_equal(nrow(events), 243)
 })
 
-test_that("get_events gives the title and URLs of each event", {
-  events <- get_events(url = get_example_url())
+test_that("get_upcoming_events gives the title and URLs of each event", {
+  events <- get_upcoming_events(url = get_example_url())
   expect_equal(events$title[1], "UniProt")
   expect_equal(
     events$url[1],
