@@ -23,5 +23,4 @@ events
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/tessr)
 - [TeSS events](https://tess.elixir-europe.org/events)
